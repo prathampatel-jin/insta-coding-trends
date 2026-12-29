@@ -1,0 +1,8 @@
+eye.jpg
+__pycache__/
+*.pyc
+.venv/
+venv/
+eye.jpg
+.mp4
+.gif
